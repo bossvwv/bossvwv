@@ -15,5 +15,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+$\color{red}{\text{jan jajo boss}}$
+
+$\color{#ff6600}{\text{jan jajo boss}}$
+
 ![](./profile-3d-contrib/profile-green-animate.svg)
 
